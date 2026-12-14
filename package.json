@@ -1,10 +1,10 @@
 {
   "name": "@onefeedapi/sdk",
-  "version": "0.1.0",
-  "description": "Read public social data with per-request price limits",
+  "version": "0.1.1",
+  "description": "Node.js SDK for OneFeedAPI social data queries with per-request USD limits and billing receipts.",
   "type": "module",
   "author": "OneFeedAPI",
-  "homepage": "https://onefeedapi.com/?utm_source=github&utm_medium=referral&utm_campaign=onefeedapi-js",
+  "homepage": "https://onefeedapi.com/?utm_source=npm&utm_medium=referral&utm_campaign=onefeedapi-js",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/onefeedapi/onefeedapi-js.git"
@@ -20,5 +20,13 @@
     "index.js",
     "index.d.ts"
   ],
-  "types": "./index.d.ts"
+  "types": "./index.d.ts",
+  "keywords": [
+    "onefeedapi",
+    "social-media",
+    "xiaohongshu",
+    "douyin",
+    "wechat",
+    "sdk"
+  ]
 }

@@ -1,9 +1,15 @@
 # OneFeedAPI for Node.js
 
-Discover APIs without a key. Requires Node.js 20+. Clone this repository and run `node --test`.
+[@onefeedapi/sdk on npm](https://www.npmjs.com/package/@onefeedapi/sdk) · Node.js SDK for OneFeedAPI social data queries with per-request USD limits and billing receipts.
+
+Discover APIs without a key. Requires Node.js 20+. Install the SDK and save the example as `catalog.mjs`, then run `node catalog.mjs`.
+
+```sh
+npm install @onefeedapi/sdk
+```
 
 ```js
-import { OneFeedAPI } from './index.js';
+import { OneFeedAPI } from '@onefeedapi/sdk';
 const api = new OneFeedAPI();
 console.log((await api.catalog()).filter(c => c.id.includes('xingtu')));
 ```
