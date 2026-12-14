@@ -1,0 +1,24 @@
+{
+  "name": "@onefeedapi/sdk",
+  "version": "0.1.0",
+  "description": "Read public social data with per-request price limits",
+  "type": "module",
+  "author": "OneFeedAPI",
+  "homepage": "https://onefeedapi.com/?utm_source=github&utm_medium=referral&utm_campaign=onefeedapi-js",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/onefeedapi/onefeedapi-js.git"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "exports": "./index.js",
+  "files": [
+    "index.js",
+    "index.d.ts"
+  ],
+  "types": "./index.d.ts"
+}
