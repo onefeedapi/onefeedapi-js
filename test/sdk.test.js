@@ -7,6 +7,7 @@ test('single page, URL encoding and receipt',async t=>{
     count++;
     assert.equal(url.href,'https://onefeedapi.com/v1/x/posts/search?query=a%26b');
     assert.equal(options.headers['X-Max-Price'],'0.04');
+    assert.equal(options.headers['X-Source'],'npm-sdk');
     assert.equal(options.headers.Authorization,'Bearer fake');
     assert.equal(options.headers['Idempotency-Key'],'sample-1234');
     return Response.json({code:'upstream_failed',request_id:'abc',meta:{billing:{amount:'0.04'}}},{status:502});

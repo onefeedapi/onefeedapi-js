@@ -1,6 +1,6 @@
 {
   "name": "@onefeedapi/sdk",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "Node.js SDK for OneFeedAPI social data queries with per-request USD limits and billing receipts.",
   "type": "module",
   "author": "OneFeedAPI",
