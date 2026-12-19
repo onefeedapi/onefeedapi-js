@@ -31,3 +31,9 @@ Each page is a separate GET request. No automatic retries. To retry the same req
 Contact: support@onefeedapi.com
 
 Requests include the fixed X-Source label npm-sdk for aggregate client statistics. No device identifier is generated. [Console](https://onefeedapi.com/console/?utm_source=github&utm_medium=package&utm_campaign=npm-sdk)
+
+**[JavaScript 处理长编号](https://onefeedapi.com/docs/sdk/?utm_source=github&utm_medium=referral&utm_campaign=onefeedapi-js&utm_content=field_note)**
+
+从 CSV 读取视频编号时保持字符串类型。用 Number 转换超过安全整数范围的编号会改变末位。
+
+Keep IDs such as `9007199254740993` as strings from import through serialization.
