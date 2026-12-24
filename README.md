@@ -1,5 +1,9 @@
 # 用 Node.js 调用抖音星图达人搜索 API · Douyin Xingtu creator search with Node.js
 
+OneFeedAPI 提供小红书笔记搜索、抖音热榜和微信公众号文章查询等 296 项接口，覆盖 22 个平台。可先查看[实时价格](https://onefeedapi.com/zh/pricing/)，再决定是否调用。请求失败不扣费。成功返回空列表可能计费，批量任务按成功子请求结算。
+
+Search RedNote notes, check Douyin trends or retrieve WeChat articles across 22 platforms and 296 operations. Check [live prices](https://onefeedapi.com/pricing/) before making a request. Failed requests are free. Successful empty pages can cost credits. Batch jobs charge only for successful components.
+
 [中文教程](README.zh-CN.md) · [English guide](README.en.md)
 
 [免费注册并领取试用额度](https://onefeedapi.com/console/?utm_source=github&utm_medium=referral&utm_campaign=onefeedapi-js&utm_content=readme_zh) · [查看定价](https://onefeedapi.com/zh/pricing/?utm_source=github&utm_medium=referral&utm_campaign=onefeedapi-js&utm_content=readme_zh) · [Sign up for trial credit](https://onefeedapi.com/en/console/?utm_source=github&utm_medium=referral&utm_campaign=onefeedapi-js&utm_content=readme_en) · [Pricing](https://onefeedapi.com/pricing/?utm_source=github&utm_medium=referral&utm_campaign=onefeedapi-js&utm_content=readme_en)
