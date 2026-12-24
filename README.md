@@ -53,3 +53,13 @@ Requests include the fixed X-Source label npm-sdk for aggregate client statistic
 从 CSV 读取视频编号时保持字符串类型。用 Number 转换超过安全整数范围的编号会改变末位。
 
 Keep IDs such as `9007199254740993` as strings from import through serialization.
+
+## [星图投放需要多少单才能保本？ · How many orders cover a campaign?](https://github.com/onefeedapi/creator-desk/blob/main/sponsor-break-even/SKILL.md)
+
+把报价和授权费分开传给助手。报价 2400 元、授权费 300 元、每单贡献 41 元，需向上取整到 66 单。该门槛不代表销量预测。
+
+Pass fees separately. A 2,400 CNY quote plus 300 CNY in licensing at 41 CNY contribution per order requires 66 orders. Round up before estimating the conversion threshold.
+
+```sh
+npx skills add onefeedapi/creator-desk --skill sponsor-break-even
+```

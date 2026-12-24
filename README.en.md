@@ -33,3 +33,11 @@ if (reply.page?.has_more && cursor && !seen.has(cursor)) {
 Use only public data you are authorized to process. Sample records are fictional. Live calls may incur charges. Review the price and set a budget before requesting another page.
 
 [Sign up for trial credit](https://onefeedapi.com/en/console/?utm_source=github&utm_medium=referral&utm_campaign=onefeedapi-js&utm_content=guide_en&capability=douyin.xingtu.creators.search) · [Pricing](https://onefeedapi.com/pricing/?utm_source=github&utm_medium=referral&utm_campaign=onefeedapi-js&utm_content=guide_en)
+
+## [How many orders cover a campaign?](https://github.com/onefeedapi/creator-desk/blob/main/sponsor-break-even/SKILL.md)
+
+Pass fees separately. A 2,400 CNY quote plus 300 CNY in licensing at 41 CNY contribution per order requires 66 orders. Round up before estimating the conversion threshold.
+
+```sh
+npx skills add onefeedapi/creator-desk --skill sponsor-break-even
+```

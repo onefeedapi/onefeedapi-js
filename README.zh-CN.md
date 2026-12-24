@@ -33,3 +33,11 @@ if (reply.page?.has_more && cursor && !seen.has(cursor)) {
 仅使用已授权的公开数据。样例中的记录是虚构的。实时请求可能计费，翻页前请查看单次费用并设置预算。
 
 [免费注册并领取试用额度](https://onefeedapi.com/console/?utm_source=github&utm_medium=referral&utm_campaign=onefeedapi-js&utm_content=guide_zh&capability=douyin.xingtu.creators.search) · [查看定价](https://onefeedapi.com/zh/pricing/?utm_source=github&utm_medium=referral&utm_campaign=onefeedapi-js&utm_content=guide_zh)
+
+## [星图投放需要多少单才能保本？](https://github.com/onefeedapi/creator-desk/blob/main/sponsor-break-even/SKILL.md)
+
+把报价和授权费分开传给助手。报价 2400 元、授权费 300 元、每单贡献 41 元，需向上取整到 66 单。该门槛不代表销量预测。
+
+```sh
+npx skills add onefeedapi/creator-desk --skill sponsor-break-even
+```
