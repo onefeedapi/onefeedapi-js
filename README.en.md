@@ -1,5 +1,20 @@
 # Douyin Xingtu creator search with Node.js
 
+### Find WeChat Channels endpoints before paying for a video
+
+[Install @onefeedapi/sdk](https://www.npmjs.com/package/@onefeedapi/sdk) with Node 20+. Save this as shortlist.mjs and run it with Node. It reads the public catalog without sending a key. It does not submit a video.
+
+```js
+import { OneFeedAPI } from '@onefeedapi/sdk'
+const catalog = await new OneFeedAPI().catalog()
+const ids = ['wechat_channels.videos.transcript.get', 'wechat_channels.videos.comments.list']
+console.table(catalog.filter(row => ids.includes(row.id)).map(row => ({
+  operation: row.id, cost: row.pricing.label_en, inputs: row.request_schema.map(p => p.name).join(', ')
+})))
+```
+
+For a transcript, start with a public share URL and keep the returned job for polling. For comments, use a video ID and budget for each page. [Batch and CSV examples in Python](https://github.com/onefeedapi/onefeedapi-python/blob/main/exporters/RESEARCH.md)
+
 [简体中文](README.zh-CN.md) · [OneFeedAPI](README.md)
 
 Check the business status and the list shape before filtering creators. An empty array can end this search. If the list is missing, keep the request ID and review the receipt before retrying.

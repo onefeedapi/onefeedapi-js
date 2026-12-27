@@ -1,5 +1,20 @@
 # 用 Node.js 调用抖音星图达人搜索 API · Douyin Xingtu creator search with Node.js
 
+### Find WeChat Channels endpoints before paying for a video
+
+[Install @onefeedapi/sdk](https://www.npmjs.com/package/@onefeedapi/sdk) with Node 20+. Save this as shortlist.mjs and run it with Node. It reads the public catalog without sending a key. It does not submit a video.
+
+```js
+import { OneFeedAPI } from '@onefeedapi/sdk'
+const catalog = await new OneFeedAPI().catalog()
+const ids = ['wechat_channels.videos.transcript.get', 'wechat_channels.videos.comments.list']
+console.table(catalog.filter(row => ids.includes(row.id)).map(row => ({
+  operation: row.id, cost: row.pricing.label_en, inputs: row.request_schema.map(p => p.name).join(', ')
+})))
+```
+
+For a transcript, start with a public share URL and keep the returned job for polling. For comments, use a video ID and budget for each page. [Batch and CSV examples in Python](https://github.com/onefeedapi/onefeedapi-python/blob/main/exporters/RESEARCH.md)
+
 OneFeedAPI 提供小红书笔记搜索、抖音热榜和微信公众号文章查询等 296 项接口，覆盖 22 个平台。可先查看[实时价格](https://onefeedapi.com/zh/pricing/)，再决定是否调用。请求失败不扣费。成功返回空列表可能计费，批量任务按成功子请求结算。
 
 Search RedNote notes, check Douyin trends or retrieve WeChat articles across 22 platforms and 296 operations. Check [live prices](https://onefeedapi.com/pricing/) before making a request. Failed requests are free. Successful empty pages can cost credits. Batch jobs charge only for successful components.
